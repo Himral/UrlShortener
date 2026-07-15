@@ -419,7 +419,7 @@ This project is licensed under the **MIT License**.
 
 Software Engineer | Backend Development | Distributed Systems
 
-🔗 LinkedIn: https://linkedin.com/in/himral-garg
+🔗 LinkedIn: https://www.linkedin.com/in/himral-garg-a2b30621a/
 
 💻 GitHub: https://github.com/Himral
 
